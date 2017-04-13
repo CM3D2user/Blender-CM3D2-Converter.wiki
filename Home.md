@@ -6,4 +6,4 @@ Blender-CM3D2-Converterのwikiへようこそ！
 すべてを書き記すことは叶わないかもしれませんが、ここの情報が少しでも  
 自作MOD作成の上で役に立つことを祈っています。
 
-[インストール](Installation.md)
+[インストール](Installation)
